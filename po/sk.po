@@ -7,9 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: totem-pl-parser HEAD\n"
-"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?product=totem-"
-"pl-parser&keywords=I18N+L10N&component=General\n"
-"POT-Creation-Date: 2016-10-11 14:10+0000\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/totem-pl-parser/issues\n"
+"POT-Creation-Date: 2024-03-14 09:15+0000\n"
 "PO-Revision-Date: 2016-10-12 19:54+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -20,38 +19,37 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
 "X-Generator: Poedit 1.8.9\n"
 
-#: ../plparse/totem-disc.c:276 ../plparse/totem-disc.c:289
-#: ../plparse/totem-disc.c:533
+#: plparse/totem-disc.c:276 plparse/totem-disc.c:289 plparse/totem-disc.c:532
 #, c-format
 msgid "Failed to mount %s."
 msgstr "Zlyhalo pripojenie „%s“."
 
-#: ../plparse/totem-disc.c:418
+#: plparse/totem-disc.c:418
 #, c-format
 msgid "No media in drive for device “%s”."
 msgstr "V mechanike zariadenia „%s“ nie je médium."
 
-#: ../plparse/totem-disc.c:476
+#: plparse/totem-disc.c:475
 #, c-format
 msgid "Please check that a disc is present in the drive."
 msgstr "Prosím, skontrolujte, či je disk v mechanike."
 
-#: ../plparse/totem-disc.c:947
+#: plparse/totem-disc.c:946
 msgid "Audio CD"
 msgstr "Zvukové CD"
 
-#: ../plparse/totem-disc.c:949
+#: plparse/totem-disc.c:948
 msgid "Video CD"
 msgstr "Video CD"
 
-#: ../plparse/totem-disc.c:951
+#: plparse/totem-disc.c:950
 msgid "DVD"
 msgstr "DVD"
 
-#: ../plparse/totem-disc.c:953
+#: plparse/totem-disc.c:952
 msgid "Digital Television"
 msgstr "Digitálna televízia"
 
-#: ../plparse/totem-disc.c:955
+#: plparse/totem-disc.c:954
 msgid "Blu-ray"
 msgstr "Blu-ray"
